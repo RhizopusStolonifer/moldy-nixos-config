@@ -135,6 +135,7 @@
     beets
     py7zr # dependency for something
     strawberry
+    calibre
 
     (python3.withPackages (
       python-pkgs: with python-pkgs; [
