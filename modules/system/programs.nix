@@ -104,7 +104,6 @@
     puddletag
     umu-launcher
     nix-search
-    feishin
     supersonic
     libqalculate
     unrar
