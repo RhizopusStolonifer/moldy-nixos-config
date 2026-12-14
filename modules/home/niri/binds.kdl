@@ -11,7 +11,7 @@ binds {
     Mod+A hotkey-overlay-title="Application Launcher" {
         spawn "dms" "ipc" "call" "spotlight" "toggle";
     }
-    Mod+S hotkey-overlay-title="Open Browser" { spawn "floorp"; }
+    Mod+S hotkey-overlay-title="Open Browser" { spawn "librewolf"; }
     Mod+V hotkey-overlay-title="Clipboard Manager" {
         spawn "dms" "ipc" "call" "clipboard" "toggle";
     }

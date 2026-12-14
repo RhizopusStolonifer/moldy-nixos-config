@@ -11,7 +11,7 @@ binds {
     Mod+R hotkey-overlay-title="Application Launcher" {
         spawn "dms" "ipc" "call" "spotlight" "toggle";
     }
-    Mod+W hotkey-overlay-title="Open Browser" { spawn "floorp"; }
+    Mod+W hotkey-overlay-title="Open Browser" { spawn "librewolf"; }
     Mod+D hotkey-overlay-title="Open Emacs" { spawn "emacs"; }
     Mod+N hotkey-overlay-title="Open Neovim" { spawn "ghostty" "-e" "nvim"; }
     Mod+S hotkey-overlay-title="Open Steam" { spawn "steam-labwc"; }

@@ -51,7 +51,6 @@
     vim
     wget
     git
-    floorp-bin
     ghostty
     alacritty
     fuzzel
