@@ -135,6 +135,7 @@
     py7zr # dependency for something
     strawberry
     calibre
+    protontricks
 
     (python3.withPackages (
       python-pkgs: with python-pkgs; [
