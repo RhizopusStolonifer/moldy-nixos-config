@@ -136,6 +136,7 @@
     strawberry
     calibre
     protontricks
+    rsync
 
     (python3.withPackages (
       python-pkgs: with python-pkgs; [
