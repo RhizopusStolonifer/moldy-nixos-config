@@ -67,6 +67,8 @@
       harfbuzz
       vulkan-loader
       gmp
+      libuv
+      libuvc
     ];
   };
 
