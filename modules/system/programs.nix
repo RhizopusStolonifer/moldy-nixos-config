@@ -157,14 +157,6 @@
         tidyverse
         languageserver
         dbplyr
-        shiny
-        DT
-        RSQLite
-        shinyalert
-        shinydashboard
-        shinythemes
-        DBI
-        shinyjs
       ];
     })
     (rstudioWrapper.override {
@@ -172,14 +164,6 @@
         tidyverse
         languageserver
         dbplyr
-        shiny
-        DT
-        RSQLite
-        shinyalert
-        shinydashboard
-        shinythemes
-        DBI
-        shinyjs
       ];
     })
   ];
