@@ -9,7 +9,7 @@
       sudo.package = sudo;
       lsar.package = lsar;
       mount.package = mount;
-      restore.package = restore;
+      #restore.package = restore;   # deprecated
       yafg.package = yafg;
       drag.package = drag;
       smart-filter.package = smart-filter;
