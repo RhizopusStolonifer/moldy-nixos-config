@@ -103,7 +103,6 @@
     p7zip
     picard
     songrec
-    puddletag
     umu-launcher
     nix-search
     supersonic

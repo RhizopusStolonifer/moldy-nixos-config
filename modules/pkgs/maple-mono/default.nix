@@ -104,6 +104,8 @@ stdenv.mkDerivation {
     foundrytools-cli
     py7zr
     fontmake
+    pyyaml
+    gftools
   ];
 
   buildPhase = ''
@@ -112,6 +114,6 @@ stdenv.mkDerivation {
 
   installPhase = ''
     mkdir -p $out/share/fonts/truetype
-    cp -a fonts/TTF-AutoHint $out/share/fonts/truetype/
+    cp -a fonts/TTF/. $out/share/fonts/truetype/
   '';
 }
